@@ -22,6 +22,8 @@ Sebelum kuliah, saya mengajar mengaji dan mata pelajaran berbasis kitab di pesan
 
 **Sedang mendalami:** JavaScript, integrasi REST API, dan pengujian aplikasi.
 
+Terbuka untuk diskusi, kolaborasi proyek, atau kesempatan magang di bidang frontend development.
+
 ---
 
 ## Teknologi yang Saya Gunakan
