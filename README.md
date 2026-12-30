@@ -18,7 +18,7 @@ Mahasiswa **Ilmu Komputer semester 1** di Cakrawala University yang sedang memba
 
 Saat ini saya fokus mempelajari cara membangun antarmuka web yang rapi, responsif, dan mudah digunakan — dimulai dari HTML/CSS, lalu JavaScript, React, hingga menghubungkan antarmuka ke REST API.
 
-Sebelum kuliah, saya mengajar mengaji dan mata pelajaran berbasis kitab di pesantren selama satu tahun. Dari sana saya belajar disiplin, ketelitian, dan cara menjelaskan sesuatu dengan jelas — kebiasaan yang sekarang saya bawa ke dalam menulis kode dan dokumentasi.
+Sebelum kuliah, saya mengajar mata pelajaran berbasis kitab berbahasa Arab di pesantren selama satu tahun. Dari sana saya belajar disiplin, ketelitian, dan cara menjelaskan sesuatu dengan jelas — kebiasaan yang sekarang saya bawa ke dalam menulis kode dan dokumentasi.
 
 **Sedang mendalami:** JavaScript, integrasi REST API, dan pengujian aplikasi.
 
