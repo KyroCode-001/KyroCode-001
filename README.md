@@ -66,6 +66,17 @@ Proyek ini dikembangkan bertahap dengan riwayat commit yang terdokumentasi — m
 
 ---
 
+## Statistik GitHub
+
+<div align="center">
+
+![Ringkasan Profil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KyroCode-001&theme=default)
+![Bahasa Terbanyak](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KyroCode-001&theme=default)
+
+</div>
+
+---
+
 ## Hubungi Saya
 
 - **Email:** [mirsyadsyafei@gmail.com](mailto:mirsyadsyafei@gmail.com)
