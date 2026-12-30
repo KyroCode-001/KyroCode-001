@@ -1,94 +1,75 @@
-# profile-page
-github profile page
-<div id="header" align="center">
-
-# 👋 Halo, Saya Irsyad Syafei!
-
-### 💻 Mahasiswa Computer Science | 🌐 Web Developer
-
-</div>
-
----
-
-### 🧩 Tentang Saya
-
-```python
-class Irsyad:
-    def __init__(self):
-        self.nama = "Irsyad Syafei"
-        self.role = "Mahasiswa Computer Science 2026"
-        self.kampus = "Universitas Cakrawala"
-        self.belajar = ["Python", "JavaScript", "HTML/CSS", "Web Development"]
-        self.minat = ["Frontend", "UI/UX Design", "Algoritma"]
-        self.motto = "Belajar hal baru tiap hari"
-```
-
-- 🎓 Fokus belajar **Web Client Development** & **Algoritma**
-- 🔭 Lagi explorasi **Python** dan **Web Development**
-- 📫 Hubungi: [emailmu@email.com](mailto:emailmu@email.com)
-- ⚡ Fun fact: Saya butuh tidur 8 jam untuk coding dengan benar
-
----
-
-### 🛠️ Teknologi & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### 📊 Statistik GitHub
-
-<p align="center">
-  <img width="460" src="https://github-readme-stats.vercel.app/api?username=GANTI_USERNAME_GITHUB_ANDA&show_icons=true&theme=vue&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img width="380" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GANTI_USERNAME_GITHUB_ANDA&layout=compact&theme=vue&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-### 🚀 Project Unggulan
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <h3>🎯 Game Tebak Angka (Python)</h3>
-      <p>Game CLI sederhana untuk latihan dasar Python: input, if/else, loop, dan random.</p>
-      <a href="https://github.com/GANTI_USERNAME_GITHUB_ANDA/tebak-angka">
-        <img src="https://img.shields.io/badge/Lihat_Project-181717?style=flat-square&logo=github" alt="Link" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <h3>🌐 Introduction Web Page</h3>
-      <p>Halaman web perkenalan diri pakai HTML + CSS, untuk latihan dasar Web Client Development.</p>
-      <a href="https://github.com/GANTI_USERNAME_GITHUB_ANDA/intro-web">
-        <img src="https://img.shields.io/badge/Lihat_Project-181717?style=flat-square&logo=github" alt="Link" />
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📫 Connect With Me
-
-<a href="https://github.com/GANTI_USERNAME_GITHUB_ANDA" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="mailto:emailmu@email.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://www.linkedin.com/in/irsyad-syafei/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
----
-
 <div align="center">
 
-### "Belajar hal baru tiap hari adalah kunci menjadi programmer hebat."
+# Muhammad Irsyad Syafei
+
+**Mahasiswa Ilmu Komputer** · Frontend Development
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-irsyad-syafei-a3496642b/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mirsyadsyafei@gmail.com)
+![Lokasi](https://img.shields.io/badge/Depok-Indonesia-4B5563?style=flat-square&logo=googlemaps&logoColor=white)
 
 </div>
+
+---
+
+## Tentang Saya
+
+Mahasiswa **Ilmu Komputer semester 1** di Cakrawala University yang sedang membangun fondasi di bidang **frontend development**.
+
+Saat ini saya fokus mempelajari cara membangun antarmuka web yang rapi, responsif, dan mudah digunakan — dimulai dari HTML/CSS, lalu JavaScript, React, hingga menghubungkan antarmuka ke REST API.
+
+Sebelum kuliah, saya mengajar mengaji dan mata pelajaran berbasis kitab di pesantren selama satu tahun. Dari sana saya belajar disiplin, ketelitian, dan cara menjelaskan sesuatu dengan jelas — kebiasaan yang sekarang saya bawa ke dalam menulis kode dan dokumentasi.
+
+**Sedang mendalami:** JavaScript, integrasi REST API, dan pengujian aplikasi.
+
+---
+
+## Teknologi yang Saya Gunakan
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**Backend & Data**
+
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+---
+
+## Proyek
+
+### TugasKu — Aplikasi Manajemen Tugas Mahasiswa
+
+Aplikasi untuk mencatat, mengelompokkan, dan memantau tugas kuliah. Dibangun sebagai proyek mata kuliah Web Application Development, lalu dikembangkan bertahap menjadi aplikasi full-stack.
+
+- **Frontend:** React, React Router, Tailwind CSS, Vite
+- **Backend:** Express.js, PostgreSQL
+- **Fitur:** 9 halaman (Beranda, Deadline, Detail Tugas, Tambah Tugas, Kalender, Statistik, Arsip, Tips, Latihan), pengelolaan state dengan Context API, integrasi REST API (GET/POST/PUT/DELETE), validasi input, dan tampilan responsif
+- **Repository:** [WAD-TugasKu](https://github.com/KyroCode-001/WAD-TugasKu)
+
+Proyek ini dikembangkan bertahap dengan riwayat commit yang terdokumentasi — mulai dari versi HTML/CSS, migrasi ke React, hingga penambahan backend dan database.
+
+---
+
+## Hubungi Saya
+
+- **Email:** [mirsyadsyafei@gmail.com](mailto:mirsyadsyafei@gmail.com)
+- **LinkedIn:** [muhammad-irsyad-syafei](https://www.linkedin.com/in/muhammad-irsyad-syafei-a3496642b/)
+- **Lokasi:** Depok, Jawa Barat, Indonesia
+
+Terbuka untuk kesempatan magang di bidang **frontend development**.
